@@ -1,0 +1,14 @@
+C:\Users\123456789\source\repos\HomeWork_9\HomeWork_9\bin\Debug\net8.0\HomeWork_9.exe
+C:\Users\123456789\source\repos\HomeWork_9\HomeWork_9\bin\Debug\net8.0\HomeWork_9.deps.json
+C:\Users\123456789\source\repos\HomeWork_9\HomeWork_9\bin\Debug\net8.0\HomeWork_9.runtimeconfig.json
+C:\Users\123456789\source\repos\HomeWork_9\HomeWork_9\bin\Debug\net8.0\HomeWork_9.dll
+C:\Users\123456789\source\repos\HomeWork_9\HomeWork_9\bin\Debug\net8.0\HomeWork_9.pdb
+C:\Users\123456789\source\repos\HomeWork_9\HomeWork_9\obj\Debug\net8.0\HomeWork_9.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\123456789\source\repos\HomeWork_9\HomeWork_9\obj\Debug\net8.0\HomeWork_9.AssemblyInfoInputs.cache
+C:\Users\123456789\source\repos\HomeWork_9\HomeWork_9\obj\Debug\net8.0\HomeWork_9.AssemblyInfo.cs
+C:\Users\123456789\source\repos\HomeWork_9\HomeWork_9\obj\Debug\net8.0\HomeWork_9.csproj.CoreCompileInputs.cache
+C:\Users\123456789\source\repos\HomeWork_9\HomeWork_9\obj\Debug\net8.0\HomeWork_9.dll
+C:\Users\123456789\source\repos\HomeWork_9\HomeWork_9\obj\Debug\net8.0\refint\HomeWork_9.dll
+C:\Users\123456789\source\repos\HomeWork_9\HomeWork_9\obj\Debug\net8.0\HomeWork_9.pdb
+C:\Users\123456789\source\repos\HomeWork_9\HomeWork_9\obj\Debug\net8.0\HomeWork_9.genruntimeconfig.cache
+C:\Users\123456789\source\repos\HomeWork_9\HomeWork_9\obj\Debug\net8.0\ref\HomeWork_9.dll
